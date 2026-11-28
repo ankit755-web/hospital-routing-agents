@@ -1,5 +1,5 @@
 # Hospital Patient Intake & Department Routing Assistant
-CSE476 Agentic AI and Intelligent Automation · CA2 · Group 8 (solo submission) · Framework: **Semantic Kernel** (Python)
+CSE476 Agentic AI and Intelligent Automation · Framework: **Semantic Kernel** (Python)
 
 A multi-agent **routing and information tool**. It takes a patient's described concern and returns the department, the intake instructions, and an offered slot, or an urgent-care advisory. **It never diagnoses, never names a disease, and always advises consulting a qualified professional.**
 
@@ -38,4 +38,3 @@ jupyter notebook demo_notebook.ipynb
 ```
 Files: `demo_notebook.ipynb` (prints the multi-agent trace), `docs/architecture.png`, `logs/run_log.jsonl` (append-only, each entry hashes the previous one, `RunLog.verify()` detects edits), `tests/test_hospital_assistant.py`.
 
-*Group-of-three extension (records-memory check) is included.*
