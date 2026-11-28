@@ -1,0 +1,6 @@
+semantic-kernel>=1.30
+pytest
+matplotlib
+nbformat
+nbconvert
+ipykernel

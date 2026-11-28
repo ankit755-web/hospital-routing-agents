@@ -1,0 +1,8 @@
+{
+  "General Medicine": {"fever": 3, "cough": 2, "cold": 2, "body ache": 3, "fatigue": 2, "tired": 2, "tiredness": 2, "weakness": 2, "headache": 2, "blood pressure": 3, "diabetes": 3, "sugar": 2, "check-up": 3, "checkup": 3, "check up": 3, "chills": 2, "dizzy": 1},
+  "Orthopaedics": {"knee": 3, "joint": 3, "back pain": 3, "neck pain": 3, "shoulder": 3, "hip": 3, "bone": 3, "sprain": 3, "fracture": 3, "muscle": 2, "stiffness": 2, "swelling": 1, "ankle": 3, "wrist": 3, "elbow": 3, "stairs": 1, "walking": 1, "sports injury": 3},
+  "ENT": {"ear": 3, "earache": 3, "hearing": 3, "nose": 3, "blocked nose": 3, "runny nose": 2, "sinus": 3, "throat": 3, "tonsil": 3, "hoarse": 3, "voice": 2, "ringing": 2, "snoring": 2},
+  "Dermatology": {"rash": 3, "itching": 3, "itchy skin": 3, "skin": 3, "acne": 3, "pimple": 3, "eczema": 3, "hair fall": 3, "dandruff": 3, "nail": 2, "patch": 2, "allergy": 1, "fungal": 2, "wart": 3},
+  "Gastroenterology": {"stomach": 3, "abdominal": 3, "belly": 2, "acidity": 3, "heartburn": 3, "bloating": 3, "gas": 2, "indigestion": 3, "constipation": 3, "loose motion": 3, "diarrhoea": 3, "diarrhea": 3, "nausea": 2, "vomiting": 2, "appetite": 2, "swallowing": 2},
+  "Ophthalmology": {"eye": 3, "eyes": 3, "vision": 3, "blurred": 3, "spectacle": 3, "glasses": 2, "watering": 2, "red eye": 3, "eyelid": 3, "reading": 1}
+}

@@ -1,0 +1,18 @@
+# Virtual environments (never upload these)
+hospitalAI/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Runtime copy of records memory (created when the demo runs)
+runtime/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
